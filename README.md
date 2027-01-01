@@ -22,7 +22,7 @@ The project addresses everyday educational practice through lightweight, reusabl
 Report reproducible bugs and accessibility suggestions through [Issues](https://github.com/voroninaula060406-ops/lipuchki-online/issues). Please do not include children's names, photos or other personal information.
 
 ## Licensing
-The repository is publicly visible, but an open-source license has not yet been granted. Rights to code and illustrations must be reviewed before reuse or redistribution.
+Project-owned software is licensed under [MIT](LICENSE). Artwork and branding are excluded; see [license scope](ASSET_RIGHTS.md). Artwork provenance remains under review.
 
 [Русская версия](README.ru.md)
 
