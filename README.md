@@ -3,6 +3,8 @@
 A browser-based collection of Russian-language educational games for practicing everyday sorting, body-part recognition and arithmetic.
 
 ## Quick start
+Open [the games hub](games.html) to choose an activity.
+
 Clone or download this repository and open `index.html`, `body.html` or `math.html` in a modern browser. No account, server or API key is required.
 
 | Activity | Page |
@@ -23,3 +25,11 @@ Report reproducible bugs and accessibility suggestions through [Issues](https://
 The repository is publicly visible, but an open-source license has not yet been granted. Rights to code and illustrations must be reviewed before reuse or redistribution.
 
 [Русская версия](README.ru.md)
+
+## Everyday life skills
+- [Morning routine](life-skills.html?module=morning)
+- [Evening routine](life-skills.html?module=evening)
+- [Personal hygiene](life-skills.html?module=hygiene)
+- [Home safety](life-skills.html?module=safety)
+
+These modules offer large text and high-contrast controls. Classroom and assistive technology testing is pending.
