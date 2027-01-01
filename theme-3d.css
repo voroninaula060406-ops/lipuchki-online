@@ -30,3 +30,5 @@ body.contrast{background:white;color:black}body.contrast header,body.contrast .g
 .game .illustrated [hidden]{display:none!important}
 .game .illustrated span{font-size:65px}
 @media(max-width:420px){.game .illustrated{height:150px}.game .illustrated img{max-height:150px}}
+
+.helper-panel{display:flex;align-items:center;gap:18px;background:linear-gradient(135deg,#fff8cc,#e7ddff);border:3px solid white;border-radius:28px;padding:16px;margin:24px 0;box-shadow:0 6px 0 #c3b4d9,0 12px 24px #49396b20}.helper-panel img{flex:none;width:clamp(78px,20vw,116px);height:auto}.helper-panel p{margin:4px 0}.earned-star{font-weight:bold;margin-top:15px;color:#50320b}.contrast .helper-panel{background:white;border:2px solid black;box-shadow:none}@media print{.helper-panel{display:none!important}}
