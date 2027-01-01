@@ -1,0 +1,25 @@
+/* Shared dimensional, playful theme; no external assets. */
+body{background:radial-gradient(ellipse at 8% 5%,#ffedb0 0,transparent 36%),radial-gradient(ellipse at 95% 15%,#e0caff 0,transparent 42%),linear-gradient(145deg,#fff8ed,#e8f7ff);min-height:100vh;color:#302545}
+main{padding:clamp(12px,3vw,30px)}
+header{position:relative;overflow:hidden;background:linear-gradient(135deg,#d6c3ff,#b6e6ff 65%,#fff1b5);border:3px solid #fff;border-radius:32px;box-shadow:0 9px 0 #a6a0d7,0 20px 35px #55458c25;padding:38px 18px}
+header h1{text-shadow:0 2px 0 #fff}
+.games{gap:26px;margin:32px 0}
+.game{--top:#fff3c5;--bottom:#ffcf83;--edge:#d69b4f;background:linear-gradient(150deg,var(--top),var(--bottom))!important;border:3px solid #ffffffcf;border-radius:28px;box-shadow:0 8px 0 var(--edge),0 15px 24px #49396b23,inset 0 2px 3px #fff;transition:transform .15s,box-shadow .15s;min-height:260px}
+.game:nth-child(4n+2){--top:#ffe5f3;--bottom:#f5b4dc;--edge:#c47cac}
+.game:nth-child(4n+3){--top:#e4f7ff;--bottom:#a4d9fa;--edge:#68a7d0}
+.game:nth-child(4n+4){--top:#eafbd9;--bottom:#bce9a0;--edge:#82b96b}
+.game:hover{transform:translateY(-4px);box-shadow:0 12px 0 var(--edge),0 20px 28px #49396b23}
+.game:active{transform:translateY(5px);box-shadow:0 3px 0 var(--edge)}
+.game .emoji{display:grid;place-items:center;width:100px;height:100px;border-radius:32px;background:linear-gradient(145deg,#fff,#ffffff65);box-shadow:inset 0 3px 5px #fff,0 7px 12px #543a6925;font-size:65px;filter:drop-shadow(0 3px 2px #0002)}
+.game h2{margin:16px 0 0}.game p{margin:8px 0 18px}
+.game .play{background:linear-gradient(#8054bd,#55328c);box-shadow:0 5px 0 #38205d,inset 0 2px 1px #ffffff45;border-radius:18px}
+button:not(#board button),a.back,.hub-nav a{box-shadow:0 4px 0 #49396b40,0 7px 12px #49396b18;transition:transform .12s;min-height:44px}
+button:not(#board button):active{transform:translateY(3px)}
+#choices button{background:linear-gradient(145deg,#fff,#e9ddff);border:2px solid #a68bce;border-radius:20px;padding:18px;box-shadow:0 5px 0 #a18ac8,0 9px 15px #49396b19}
+#choices button:nth-child(3n+2){background:linear-gradient(145deg,#fff,#d9f5e2);border-color:#80b99b;box-shadow:0 5px 0 #80b99b}
+#choices button:nth-child(3n+3){background:linear-gradient(145deg,#fff,#ffebc6);border-color:#d2a35e;box-shadow:0 5px 0 #d2a35e}
+#question,#task,#example{border-radius:24px;background:#fff;box-shadow:0 5px 0 #ddd0ef;padding:18px}
+#completed,#award{box-shadow:0 8px 0 #dcc6a0,0 16px 25px #49396b20}
+body.contrast{background:white;color:black}body.contrast header,body.contrast .game,body.contrast #choices button,body.contrast #question{background:white!important;color:black!important;border:2px solid black;box-shadow:none}body.contrast .play{background:black;color:white;box-shadow:none}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+@media print{body{background:white!important}*{box-shadow:none!important;text-shadow:none!important}#completed button{display:none!important}}
