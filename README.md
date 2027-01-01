@@ -25,3 +25,11 @@ Report reproducible bugs and accessibility suggestions through [Issues](https://
 The repository is publicly visible, but an open-source license has not yet been granted. Rights to code and illustrations must be reviewed before reuse or redistribution.
 
 [Русская версия](README.ru.md)
+
+## Everyday life skills
+- [Morning routine](life-skills.html?module=morning)
+- [Evening routine](life-skills.html?module=evening)
+- [Personal hygiene](life-skills.html?module=hygiene)
+- [Home safety](life-skills.html?module=safety)
+
+These modules offer large text and high-contrast controls. Classroom and assistive technology testing is pending.
