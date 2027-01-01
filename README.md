@@ -3,6 +3,8 @@
 A browser-based collection of Russian-language educational games for practicing everyday sorting, body-part recognition and arithmetic.
 
 ## Quick start
+Open [the games hub](games.html) to choose an activity.
+
 Clone or download this repository and open `index.html`, `body.html` or `math.html` in a modern browser. No account, server or API key is required.
 
 | Activity | Page |
