@@ -23,3 +23,10 @@ button:not(#board button):active{transform:translateY(3px)}
 body.contrast{background:white;color:black}body.contrast header,body.contrast .game,body.contrast #choices button,body.contrast #question{background:white!important;color:black!important;border:2px solid black;box-shadow:none}body.contrast .play{background:black;color:white;box-shadow:none}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
 @media print{body{background:white!important}*{box-shadow:none!important;text-shadow:none!important}#completed button{display:none!important}}
+
+/* Illustrated card assets; emoji fallback if the image is unavailable. */
+.game .illustrated{width:100%;max-width:240px;height:180px;background:radial-gradient(ellipse at center,#ffffffc0,transparent 70%);box-shadow:none;border-radius:20px;display:grid;place-items:center}
+.game .illustrated img{display:block;width:100%;height:100%;max-height:180px;object-fit:contain;filter:drop-shadow(0 6px 5px #49396b25)}
+.game .illustrated [hidden]{display:none!important}
+.game .illustrated span{font-size:65px}
+@media(max-width:420px){.game .illustrated{height:150px}.game .illustrated img{max-height:150px}}
