@@ -1,0 +1,25 @@
+# Lipuchki Online — World of Velcro Learning
+
+A browser-based collection of Russian-language educational games for practicing everyday sorting, body-part recognition and arithmetic.
+
+## Quick start
+Clone or download this repository and open `index.html`, `body.html` or `math.html` in a modern browser. No account, server or API key is required.
+
+| Activity | Page |
+|---|---|
+| Put things away | [index.html](index.html) |
+| My body | [body.html](body.html) |
+| Arithmetic up to 10, 20 or 100 | [math.html](math.html) |
+
+Games include feedback and printable achievement certificates. The project aims to support teachers and caregivers, including those adapting activities for learners with special educational needs. Accessibility and classroom suitability still require evaluation.
+
+## Who uses this and why it matters
+The project addresses everyday educational practice through lightweight, reusable browser activities. Independent adoption and usage metrics have not yet been established. Teachers and caregivers are invited to test the games and report usability issues.
+
+## Maintenance and feedback
+Report reproducible bugs and accessibility suggestions through [Issues](https://github.com/voroninaula060406-ops/lipuchki-online/issues). Please do not include children's names, photos or other personal information.
+
+## Licensing
+The repository is publicly visible, but an open-source license has not yet been granted. Rights to code and illustrations must be reviewed before reuse or redistribution.
+
+[Русская версия](README.ru.md)
