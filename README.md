@@ -10,8 +10,9 @@ Lipuchki Online is an educational project designed to help children develop ever
 
 - Free access
 - No registration required
-- No paid subscription
-- Works on computers, tablets and smartphones
+- The platform currently offers 28 educational game sections, including 25 everyday life skills modules.
+-  No paid subscription required
+-  Works on computers, tablets and smartphones
 - Russian-language educational activities
 - Printable achievement certificates
 - Interactive feedback and rewards
@@ -30,7 +31,7 @@ Its main goals are to:
 
 ## Educational activities
 
-The platform currently offers 13 educational games and activities.
+The platform currently offers 28 educational game sections, including 25 everyday life skills modules with 127 tasks.
 
 Selected activities include:
 
